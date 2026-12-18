@@ -1,40 +1,169 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>موقعي على AWS Amplify</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Team One | AWS Amplify Deployment</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="hero">
-    <p class="tag">Cloud Task 4</p>
-    <h1>أهلاً، هذا موقعي المنشور على AWS Amplify</h1>
-    <p class="lead">موقع ثابت بسيط مكتوب بـ HTML وCSS، ويتحدّث تلقائياً كل ما أرفع تعديل على GitHub.</p>
-    <a class="btn" href="#steps"> 1كيف تم النشر</a>
+  <!-- أشكال خلفية ملونة -->
+  <div class="bg-orb orb-1" aria-hidden="true"></div>
+  <div class="bg-orb orb-2" aria-hidden="true"></div>
+  <div class="bg-orb orb-3" aria-hidden="true"></div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <span>Team One</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#stack">التكامل</a>
+        <a href="#deploy">How we can deploy it</a>
+        <a href="#terminal">التحديثات</a>
+      </nav>
+    </div>
   </header>
 
   <main>
-    <section id="steps">
-      <h2>خطوات النشر</h2>
-      <ol class="steps">
-        <li>كتبت الموقع بـ HTML وCSS</li>
-        <li>رفعت الكود إلى مستودع GitHub</li>
-        <li>ربطت المستودع بـ AWS Amplify (الفرع main)</li>
-        <li>Amplify بنى الموقع ونشره على رابط عام</li>
-        <li>أي Commit جديد يعيد النشر تلقائياً</li>
-      </ol>
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="badge">AWS Amplify • GitHub Integration • VS Code</div>
+      <h1>
+        تم إنشاء هذا الموقع باستخدام <span>AWS Amplify</span>
+      </h1>
+      <p class="lead">
+        مرتبط مباشرةً بمستودع <strong>GitHub</strong> ويُدار من داخل <strong>Visual Studio Code</strong>،
+        مع اعتماد التحديثات المستمرة عبر <strong>Terminal</strong> لصالح فريق <strong>Team One</strong>.
+      </p>
+
+      <div class="pill-row">
+        <div class="pill">
+          <span class="dot violet"></span>
+          <span>Hosting: AWS Amplify</span>
+        </div>
+        <div class="pill">
+          <span class="dot cyan"></span>
+          <span>Source: GitHub Repo</span>
+        </div>
+        <div class="pill">
+          <span class="dot coral"></span>
+          <span>Editor: Visual Studio Code</span>
+        </div>
+        <div class="pill">
+          <span class="dot mint"></span>
+          <span>Updates: Git Terminal</span>
+        </div>
+      </div>
+
+      <!-- بطاقة معمارية بصرية مختصرة -->
+      <div class="flow-banner">
+        <div class="flow-node">
+          <strong>VS Code</strong>
+          <small>تعديل الملفات</small>
+        </div>
+        <span class="flow-arrow">←</span>
+        <div class="flow-node">
+          <strong>Terminal</strong>
+          <small>add / commit / push</small>
+        </div>
+        <span class="flow-arrow">←</span>
+        <div class="flow-node">
+          <strong>GitHub Repo</strong>
+          <small>فرع main</small>
+        </div>
+        <span class="flow-arrow">←</span>
+        <div class="flow-node highlight">
+          <strong>AWS Amplify</strong>
+          <small>بناء ونشر تلقائي</small>
+        </div>
+      </div>
     </section>
 
-    <section>
-      <h2>عنّي</h2>
-      <p>اسمي: <strong>اكتب اسمك هنا</strong></p>
-      <p>أتعلم حالياً الحوسبة السحابية (Cloud Computing).</p>
+    <!-- بطاقات التكامل -->
+    <section id="stack" class="container section">
+      <div class="section-head">
+        <h2>آلية العمل والتكامل</h2>
+        <p>كل طبقة تؤدي دوراً واضحاً لتسريع النشر وتقليل الأخطاء اليدوية.</p>
+      </div>
+
+      <div class="cards-grid">
+        <article class="card card-violet">
+          <div class="shape-tag">01</div>
+          <h3>AWS Amplify</h3>
+          <p>استضافة الموقع الثابت، إدارة إعدادات البناء عبر <code>amplify.yml</code>، وإطلاق النسخ تلقائياً بعد كل دفع.</p>
+        </article>
+
+        <article class="card card-cyan">
+          <div class="shape-tag">02</div>
+          <h3>GitHub Integration</h3>
+          <p>ربط المستودع بالفرع الرئيسي لتتبع الإصدارات والرجوع لأي Commit عند الحاجة.</p>
+        </article>
+
+        <article class="card card-coral">
+          <div class="shape-tag">03</div>
+          <h3>Visual Studio Code</h3>
+          <p>تحرير ملفات <code>index.html</code> و<code>styles.css</code> ومعاينة التعديلات محلياً قبل الرفع.</p>
+        </article>
+
+        <article class="card card-mint">
+          <div class="shape-tag">04</div>
+          <h3>Terminal Updates</h3>
+          <p>اعتماد التحديثات عبر أوامر Git السريعة بدلاً من الرفع اليدوي للملفات.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- How we can deploy it -->
+    <section id="deploy" class="container section">
+      <div class="section-head">
+        <h2 dir="ltr" class="en-heading">How we can deploy it</h2>
+        <p>من Visual Code إلى Repository ثم إلى Amplify بخطوات واضحة:</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <span class="step-num">1</span>
+          <h3>التعديل في Visual Code</h3>
+          <p>افتح مجلد المشروع في VS Code، أضف أو عدّل الملفات، وتأكد من وجود <code>amplify.yml</code> في الجذر.</p>
+        </div>
+
+        <div class="step-card">
+          <span class="step-num">2</span>
+          <h3>الرفع إلى Repository (GitHub)</h3>
+          <p>افتح Terminal داخل VS Code وادفع التعديلات إلى الفرع <code>main</code> في مستودع GitHub.</p>
+        </div>
+
+        <div class="step-card">
+          <span class="step-num">3</span>
+          <h3>النشر التلقائي إلى Amplify</h3>
+          <p>يلتقط AWS Amplify التحديث الجديد من Repository وينفّذ Build &amp; Deploy لتحديث الرابط المباشر.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- أوامر التيرمينال -->
+    <section id="terminal" class="container section">
+      <div class="terminal-box">
+        <div class="terminal-bar">
+          <span class="t-dot red"></span>
+          <span class="t-dot yellow"></span>
+          <span class="t-dot green"></span>
+          <span class="terminal-title">Terminal — Team One Workflow</span>
+        </div>
+        <pre dir="ltr"><code>git status
+git add .
+git commit -m "Update site via Terminal"
+git pull --rebase origin main
+git push origin main</code></pre>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <p>النسخة 1.0 — تم النشر بواسطة AWS Amplify</p>
+  <footer class="footer container">
+    <p><strong>Team One</strong> • Deployed with AWS Amplify, GitHub &amp; Visual Studio Code</p>
   </footer>
 </body>
 </html>
